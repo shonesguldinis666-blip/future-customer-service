@@ -1,0 +1,20 @@
+{
+  "shop_name": "你的店铺名称",
+  "tone": "礼貌、简洁、真实",
+  "auto_send": false,
+  "confidence_threshold": 0.86,
+  "human_escalation_topics": ["退款争议", "投诉", "食品安全", "法律风险", "低置信度"],
+  "faqs": [
+    {
+      "id": "shipping-time",
+      "intent": "shipping",
+      "question_patterns": ["多久发货", "什么时候发货"],
+      "approved_answer": "您好，正常情况下我们会在下单后按店铺页面承诺时间发出，具体以订单页面物流状态为准。"
+    }
+  ],
+  "policies": {
+    "return": "请填写店铺实际退换货规则",
+    "refund": "请填写店铺实际退款规则",
+    "promotion": "请填写当前有效活动规则"
+  }
+}

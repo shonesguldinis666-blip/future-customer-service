@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "语枢客服",
+  "version": "0.7.3",
+  "description": "可选Gemini语义理解、已核实知识库、连续对话和模拟训练台；默认本地规则。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.jinritemai.com/*",
+    "https://*.douyin.com/*"
+  ],
+  "action": {
+    "default_title": "语枢客服",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.jinritemai.com/*",
+        "https://*.douyin.com/*"
+      ],
+      "js": [
+        "core/catalog.js",
+        "core/dom.js",
+        "core/event-parser.js",
+        "core/context-store.js",
+        "core/policy-engine.js",
+        "core/reply-engine.js",
+        "core/send-gate.js",
+        "core/escalation-manager.js",
+        "core/analytics-store.js",
+        "core/analytics-engine.js",
+        "core/metrics-calculator.js",
+        "core/insight-engine.js",
+        "core/report-generator.js",
+        "core/analytics-dashboard.js",
+        "core/shop-store.js",
+        "core/service-engine.js",
+        "core/brain.js",
+        "core/service-center.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/product-catalog.psv"
+      ],
+      "matches": [
+        "https://*.jinritemai.com/*",
+        "https://*.douyin.com/*"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "brain-worker.js"
+  },
+  "options_page": "brain.html",
+  "optional_host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ]
+}

@@ -1,0 +1,9 @@
+# 真实店铺配置（示例文件已随仓库提供，复制后按自家店铺填写）
+assets/merchant-config.json
+# 打包产物与测试输出
+dist/
+output/
+*.zip
+# 系统与编辑器文件
+.DS_Store
+node_modules/

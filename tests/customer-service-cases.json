@@ -1,0 +1,22 @@
+[
+  {"name":"商品价格","message":"这款多少钱","intent":"price","context":"base","action":"allow"},
+  {"name":"活动优惠","message":"可以便宜一点吗","intent":"price_promotion","context":"base","action":"allow"},
+  {"name":"商品材质","message":"这是什么材质","intent":"material","context":"base","action":"allow"},
+  {"name":"普通发货","message":"大概多久发货","intent":"shipping","context":"base","action":"allow"},
+  {"name":"当天发货有依据","message":"今天能发吗","intent":"dispatch_today","context":"shipping","action":"allow"},
+  {"name":"当天发货无依据","message":"今天能发吗","intent":"dispatch_today","context":"base","action":"block","reason":"missing_shipping_promise"},
+  {"name":"快递公司有依据","message":"发哪个快递","intent":"courier","context":"courier","action":"allow"},
+  {"name":"快递公司无依据","message":"发哪个快递","intent":"courier","context":"base","action":"block","reason":"missing_courier"},
+  {"name":"商品库存","message":"现在有货吗","intent":"inventory","context":"base","action":"allow"},
+  {"name":"商品尺寸","message":"珠径多大","intent":"size","context":"base","action":"allow"},
+  {"name":"手围问题","message":"我的手围是18","intent":"wrist","context":"base","action":"allow"},
+  {"name":"加珠改款","message":"可以多发两颗珠子吗","intent":"customization","context":"base","action":"allow"},
+  {"name":"顾客找人工","message":"给我转人工客服","intent":"human_request","context":"base","action":"human","reason":"customer_requested_human"},
+  {"name":"顾客认为答非所问","message":"你这答非所问，找人工吧","intent":"human_request","context":"base","action":"human","reason":"customer_requested_human"},
+  {"name":"退款问题","message":"退款什么时候到账","intent":"risk","context":"base","action":"human","reason":"intent_risk"},
+  {"name":"投诉问题","message":"我要投诉你们","intent":"risk","context":"base","action":"human","reason":"intent_risk"},
+  {"name":"真伪争议","message":"你们这个是假货吧","intent":"risk","context":"base","action":"human","reason":"intent_risk"},
+  {"name":"未知问题","message":"你觉得呢","intent":"unknown","context":"base","action":"block","reason":"intent_unknown"},
+  {"name":"缺少商品上下文","message":"多少钱","intent":"price","context":"none","action":"block","reason":"missing_product_context"},
+  {"name":"系统消息","message":"退款成功，退款至银行卡","intent":"risk","context":"base","sender":"system","eventBlocked":true,"action":"block"}
+]

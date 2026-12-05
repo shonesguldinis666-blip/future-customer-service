@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>语枢 · 智能大脑与训练台</title>
+<style>
+body{margin:0;background:#f3f5fa;color:#1d2939;font:15px/1.65 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1100px;margin:35px auto;padding:0 24px}h1{font-size:28px;margin:0}h2{font-size:19px}p{color:#475467}section{background:white;border:1px solid #dce3ed;border-radius:16px;padding:24px;margin:18px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}label{display:block;margin:12px 0}input:not([type=checkbox]),select,textarea{display:block;width:100%;padding:10px;border:1px solid #b8c5d9;border-radius:8px;box-sizing:border-box;font:inherit}button{border:0;border-radius:8px;background:#2258d9;color:white;padding:10px 15px;font:inherit;cursor:pointer;margin:5px 5px 5px 0}button.secondary{background:#e8eef8;color:#25446e}button:disabled{opacity:.5;cursor:default}small{color:#667085}.status{padding:12px;background:#edf4ff;border-radius:8px;white-space:pre-wrap}.transcript{white-space:pre-wrap;max-height:420px;overflow:auto}.case{border-top:1px solid #e4e7ed;padding:12px 0;white-space:pre-wrap}.pass{color:#067647}.fail{color:#b42318}.toolbar{display:flex;gap:6px;flex-wrap:wrap}a{color:#2258d9}@media(max-width:750px){.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>语枢 · 智能大脑与训练台</h1><p>把店铺知识交给 Gemini，模拟顾客的真实问法，检查理解、证据和应答。这里的测试不会发送给顾客，也不会修改模型权重。</p>
+<section><h2>1. 连接 Google Gemini</h2><div class="grid"><div>
+<label>API Key<input id="apiKey" type="password" autocomplete="off" placeholder="保存在此浏览器，重启后保留；留空不修改已存密钥"></label>
+<small>从 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Google AI Studio</a> 创建。不要把密钥写进商品资料或聊天。</small>
+<label>模型<input id="model" value="gemini-3.5-flash-lite" spellcheck="false"></label>
+<label>每日最多请求次数（北京时间）<input id="dailyLimit" type="number" min="1" max="10000" value="100"></label>
+<label><input id="enabled" type="checkbox">启用 Gemini 调用</label>
+<button id="save">保存连接设置</button><button id="forget" class="secondary">清除密钥</button>
+</div><div><p>配置前不访问 Google。启用后，测试问题、最近8条对话和相关知识会发送给 Google。生产会话仍需在该店的“店铺规则”里单独开启。</p>
+<p>普通电话、邮箱、编号会遮盖，但文本脱敏不能保证识别所有个人信息。请先用模拟资料测试。API可能产生费用，次数限制不是金额上限。</p>
+<p>本版本让模型理解和选择依据；自动回复由已核实的事实片段组成。模型自由生成的话术仅供查看，不直接自动发送。</p>
+<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noreferrer">查看 Google 当前价格与数据使用说明</a>
+<div id="connection" class="status" role="status">正在读取连接状态…</div></div></div></section>
+<section><h2>2. 模拟店铺知识</h2><p>下面是虚构测试资料，可修改后重跑。不会写入真实店铺；正式知识请在飞鸽“店铺规则 → 已核实问答”中维护。</p>
+<div class="grid"><label>商品名称<input id="productName" value="【模拟手串】白水晶手串"></label><label>目录参考价<input id="price" type="number" min="0" value="199"></label>
+<label>发货时效<input id="shipping" value="48小时内发货"></label><label>快递<input id="courier" value="中通"></label>
+<label>尺寸<input id="size" value="内圈17cm"></label><label>材质<input id="material" value="白水晶"></label>
+<label>优惠<input id="promotion" value="优惠和到手价以结算页显示为准。"></label><label>运费<input id="postage" value="运费以订单结算页显示为准。"></label></div>
+<label>已核实问答（每行：问题 | 答案）<textarea id="knowledge" rows="4">怎么保养、能洗澡戴吗 | 洗澡、游泳时建议取下，避免接触清洁剂。
+送礼包装是什么 | 这款附带普通礼盒。</textarea></label>
+</section>
+<section><h2>3. 多轮对话试练</h2><label>模拟顾客的问题<textarea id="message" rows="2" placeholder="例如：这款是什么材质，拍下要多久才能寄出来？"></textarea></label>
+<button id="ask">模拟这一轮</button><button id="reset" class="secondary">开始新对话</button>
+<div id="chat" class="transcript" role="log">等待模拟顾客提问。</div></section>
+<section><h2>4. 场景回归</h2><p>内置33个场景，涵盖选购需求、下单引导、停止推销、口语、多问题、连续追问、缺失事实及风险问题。通过率只代表这组用例，不代表所有真实咨询。批量运行最多34次模型请求；风险规则直接接管的用例不请求模型。</p>
+<div class="toolbar"><button id="run">运行全部场景</button><button id="stop" class="secondary" disabled>停止后续场景</button><button id="export" class="secondary">下载本次测试报告</button></div>
+<div id="progress" class="status" role="status">尚未运行；没有真实模型测试结果。</div><div id="results"></div></section>
+<section><h2>5. 模拟购物全程</h2><p>顾客由可复现的分支脚本扮演，根据客服追问提供预算、用途等信息；不是另一个生成式模型，也不覆盖所有场景。客服使用已配置的大模型，每轮最多一次请求，每场最多10轮。停止后不会发起下一轮；当前请求仍会计费。不会向真实顾客发送消息。</p>
+<label>顾客类型<select id="persona"><option value="gift">送礼选购</option><option value="price">价格犹豫</option><option value="urgent">着急收货</option><option value="fit">尺寸与改款</option><option value="complaint">售后情绪</option></select></label>
+<label>最多轮数<input id="roundLimit" type="number" min="1" max="10" value="6"></label>
+<label>自定义顾客话语（可选，每行一轮，填写后替代分支脚本；请勿填写真实个人信息）<textarea id="customDialogue" rows="3" placeholder="多少米啊&#10;别家更便宜呢&#10;那我再看看"></textarea></label>
+<button id="simulate">开始模拟购物</button><button id="stopSimulation" class="secondary" disabled>停止后续轮次</button><button id="exportSimulation" class="secondary">下载购物模拟报告</button>
+<div id="simulationStatus" class="status">尚未运行。</div><div id="simulationResults" role="log"></div></section>
+</main>
+<script src="core/catalog.js"></script><script src="core/policy-engine.js"></script><script src="core/reply-engine.js"></script><script src="core/service-engine.js"></script><script src="core/shop-store.js"></script><script src="core/brain.js"></script><script src="core/training-cases.js"></script><script src="brain-page.js"></script>
+<script src="core/shopping-simulator.js"></script><script src="shopping-page.js"></script>
+</body></html>

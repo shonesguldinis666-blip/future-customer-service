@@ -1,0 +1,42 @@
+"use strict";
+const fs = require("node:fs"), vm = require("node:vm"), path = require("node:path"), assert = require("node:assert/strict");
+const root = path.resolve(__dirname, "..");
+function storage() { const data={};return { data, async setAccessLevel() {}, async get(k){ return { [k]:data[k] }; }, async set(v){ Object.assign(data,v); }, async remove(k){delete data[k];} }; }
+const local=storage(),session=storage(); let listener, calls=0, status=200, captured;
+const optionsURL="chrome-extension://test/brain.html";
+const chrome={ storage:{local,session}, permissions:{async contains(){return true;}}, runtime:{id:"test",getURL:p=>"chrome-extension://test/"+p,getManifest:()=>({options_page:"brain.html"}),onMessage:{addListener(fn){listener=fn;}}}};
+const sandbox={chrome,URL,Intl,Date,setTimeout,clearTimeout,AbortController,console,
+ fetch:async(url,options)=>{calls++;captured={url,options};return {ok:status===200,status,async text(){return JSON.stringify({candidates:[{finishReason:"STOP",content:{parts:[{text:JSON.stringify({action:"human",intents:["unknown"],factIds:[],question:"none",acknowledgement:"none",draft:"需要核实",summary:"咨询"})}]}}],usageMetadata:{totalTokenCount:20}});}};}};
+vm.createContext(sandbox);
+let storedKey;
+sandbox.yushuKeyVault = {async access(mode,value){if(mode==="set")storedKey=value; if(mode==="delete")storedKey=undefined; return storedKey;}};
+sandbox.importScripts=(file)=>{if(file!=="core/key-vault.js")vm.runInContext(fs.readFileSync(path.join(root,file),"utf8"),sandbox);};
+vm.runInContext(fs.readFileSync(path.join(root,"brain-worker.js"),"utf8"),sandbox);
+const owner={id:"test",url:optionsURL},page={id:"test",url:"https://im.jinritemai.com/pc_seller_v2/main/workspace?selfId=123",tab:{id:5},frameId:0};
+const send=(message,sender=owner)=>new Promise(resolve=>listener(message,sender,resolve));
+const payload={message:"你好",facts:[],history:[],unknown:[],productKnown:false};
+(async()=>{
+ assert.equal((await send({type:"YUSHU_BRAIN_STATUS"},page)).error,"unauthorized");
+ assert.equal((await send({type:"YUSHU_BRAIN_PLAN",payload})).error,"disabled");assert.equal(calls,0);
+ assert.equal((await send({type:"YUSHU_BRAIN_SAVE",enabled:true,model:"gemini-3.5-flash-lite",dailyLimit:2,apiKey:"fixture-secret"},page)).error,"unauthorized");
+ assert.equal((await send({type:"YUSHU_BRAIN_SAVE",enabled:true,model:"gemini-3.5-flash-lite",dailyLimit:2,apiKey:"fixture-secret"})).ok,true);
+ assert.doesNotMatch(JSON.stringify(local.data),/fixture-secret/);
+ assert.equal(storedKey,"fixture-secret");
+ await session.remove("yushu.gemini.key");
+ assert.equal((await send({type:"YUSHU_BRAIN_STATUS"})).hasKey,true);
+ await send({type:"YUSHU_BRAIN_SAVE",enabled:true,model:"gemini-3.5-flash-lite",dailyLimit:2,apiKey:""});
+ assert.equal(storedKey,"fixture-secret");
+ assert.doesNotMatch(JSON.stringify(await send({type:"YUSHU_BRAIN_STATUS"})),/fixture-secret/);
+ assert.equal((await send({type:"YUSHU_BRAIN_PLAN",payload},page)).error,"shop_disabled");
+ local.data["yushu.rules.v1:douyin:123"]={brainMode:"grounded"};
+ assert.equal((await send({type:"YUSHU_BRAIN_PLAN",payload},page)).ok,true);
+ assert.ok(captured.url.startsWith("https://generativelanguage.googleapis.com/"));assert.ok(!captured.url.includes("fixture-secret"));
+ assert.equal(captured.options.headers["x-goog-api-key"],"fixture-secret");
+ const body=JSON.parse(captured.options.body);assert.equal(body.generationConfig.responseMimeType,"application/json");
+ assert.equal(JSON.parse(body.contents[0].parts[0].text).sales.stage,"discovery");
+ await send({type:"YUSHU_BRAIN_PLAN",payload});
+ assert.equal((await send({type:"YUSHU_BRAIN_PLAN",payload})).error,"daily_limit");assert.equal(calls,2);
+ await send({type:"YUSHU_BRAIN_FORGET"}); assert.equal((await send({type:"YUSHU_BRAIN_PLAN",payload})).error,"missing_key");
+ assert.equal(storedKey,undefined);
+ console.log("Worker tests passed: root options routing, sender authorization, no key exposure, disabled bypass, quota and fixed Google endpoint");
+})().catch(e=>{console.error(e);process.exitCode=1;});
