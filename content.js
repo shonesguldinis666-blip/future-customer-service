@@ -77,12 +77,12 @@
       .collapsed .body { display: none; }
     </style>
     <section class="panel">
-      <div class="head"><span class="title">语枢客服<span class="version">0.7.0</span></span><button class="collapse" title="收起">—</button></div>
+      <div class="head"><span class="title">未来客服<span class="version">0.7.0</span></span><button class="collapse" title="收起">—</button></div>
       <div class="body">
         <div class="mode"><span class="badge">自动发送：已开启</span><button class="pause">暂停</button></div>
         <div class="healthRow"><span>页面识别</span><span class="health bad">检查中</span></div>
         <div class="conversationRow"><span>当前会话</span><span><span class="conversationState ok">自动接待</span><button class="resume" hidden>恢复自动</button></span></div>
-        <div class="toolRow"><button class="analyticsOpen">打开语枢数据中心</button></div>
+        <div class="toolRow"><button class="analyticsOpen">打开未来数据中心</button></div>
         <div class="toolRow"><button class="pause rulesOpen">店铺规则</button><button class="pause handoffOpen">人工接管</button><button class="pause evidenceOpen">运行记录</button></div>
         <div class="status">正在读取商品资料…</div>
         <div class="recent">等待顾客发送商品链接</div>

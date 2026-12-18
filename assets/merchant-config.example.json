@@ -4,6 +4,12 @@
   "auto_send": false,
   "confidence_threshold": 0.86,
   "human_escalation_topics": ["退款争议", "投诉", "食品安全", "法律风险", "低置信度"],
+  "redlines": {
+    "allowed_prices": [9.9, 19, 29.9, 199, 299],
+    "floor_price": 9.9,
+    "banned_phrases": ["最低价", "全网最低", "保证销量", "包过", "保证爆"],
+    "forbid_contact": true
+  },
   "faqs": [
     {
       "id": "shipping-time",

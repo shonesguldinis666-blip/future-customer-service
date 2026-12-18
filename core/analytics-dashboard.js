@@ -70,9 +70,9 @@
           @media (max-width: 680px) { .metricGrid { grid-template-columns: 1fr 1fr; } .sectionGrid { grid-template-columns: 1fr; } .section.wide { grid-column: auto; } .qualityGrid { grid-template-columns: 1fr 1fr; } }
         </style>
         <div class="analyticsOverlay" hidden>
-          <div class="analyticsCard" role="dialog" aria-label="语枢数据中心">
+          <div class="analyticsCard" role="dialog" aria-label="未来数据中心">
             <div class="analyticsHead">
-              <h2>语枢数据中心 <small>V0.1</small></h2>
+              <h2>未来数据中心 <small>V0.1</small></h2>
               <div class="analyticsActions">
                 <select class="analyticsRange" aria-label="日期范围">
                   <option value="today">今日</option>
@@ -183,7 +183,7 @@
             <div class="row"><span>夜间咨询占比</span><strong>${metrics.nightRatio}%</strong></div>
             <div class="row"><span>会话数量</span><strong>${metrics.sessions}（估算）</strong></div>
           </section>
-          <section class="section wide"><h3>客户洞察 · 今日语枢洞察</h3>
+          <section class="section wide"><h3>客户洞察 · 今日未来洞察</h3>
             ${listRows(insights, insight => `<div class="insight">${escapeHtml(insight)}</div>`)}
           </section>
           <section class="section wide"><h3>数据质量</h3>

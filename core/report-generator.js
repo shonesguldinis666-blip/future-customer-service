@@ -12,7 +12,7 @@
     const riskTotal = Object.values(metrics.risks).reduce((sum, value) => sum + value, 0);
     const change = metrics.comparison?.consultationChangePercent;
     const comparison = change === null || change === undefined ? "暂无上一周期基准" : `${change > 0 ? "+" : ""}${change}%`;
-    return `《语枢客服日报》\n日期范围：${metrics.rangeLabel}\n数据时区：北京时间\n\n` +
+    return `《未来客服日报》\n日期范围：${metrics.rangeLabel}\n数据时区：北京时间\n\n` +
       `咨询量：${metrics.consultations}（较上一周期 ${comparison}）\n` +
       `客服系统承接量：${metrics.handled}\n` +
       `人工介入量：${metrics.human}\n` +
@@ -26,12 +26,12 @@
       `平台争议咨询：${metrics.risks.platformDisputes}\n\n` +
       `咨询高峰：${metrics.peak.count ? `${metrics.peak.label}，${metrics.peak.count}条` : "暂无数据"}\n` +
       `夜间咨询占比：${metrics.nightRatio}%\n\n` +
-      `今日语枢洞察\n${list(insights, item => item)}\n\n` +
+      `今日未来洞察\n${list(insights, item => item)}\n\n` +
       `数据说明：统计仅覆盖插件实际捕获的数据；插件关闭或页面识别异常期间可能不完整。`;
   }
 
   function weeklyReport(metrics, insights) {
-    return dailyReport(metrics, insights).replace("《语枢客服日报》", "《语枢客服近7天周报》");
+    return dailyReport(metrics, insights).replace("《未来客服日报》", "《未来客服近7天周报》");
   }
 
   core.reports = { dailyReport, weeklyReport };

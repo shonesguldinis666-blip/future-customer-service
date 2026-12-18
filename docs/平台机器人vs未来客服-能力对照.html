@@ -1,0 +1,128 @@
+<!-- 脱敏声明：本文件为脱敏示例。已去掉店铺名称与店铺专属规则的具体数值，改为占位符。请按自家店铺规则填写占位符后再使用。 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>平台智能客服 vs 未来客服 — 能力对照</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f5f5; color: #222; line-height: 1.6; padding: 24px 16px 48px; }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 22px; margin-bottom: 6px; }
+  .sub { color: #666; font-size: 14px; margin-bottom: 20px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  h2 { font-size: 17px; margin-bottom: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { border: 1px solid #e5e5e5; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f7f7f7; font-weight: 600; }
+  th.c1 { width: 20%; }
+  th.c2, th.c3 { width: 32%; }
+  th.c4 { width: 16%; }
+  .win { color: #1a7f37; font-weight: 600; }
+  .lose { color: #b3261e; }
+  .tie { color: #666; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 20px; margin-left: 4px; }
+  .tag-weilai { background: #e6f4ea; color: #1a7f37; }
+  .tag-plat { background: #fce8e6; color: #b3261e; }
+  .tag-both { background: #e8f0fe; color: #174ea6; }
+  .point { margin-bottom: 10px; }
+  .point b { display: block; margin-bottom: 2px; }
+  .point p { color: #444; font-size: 14px; }
+  .verdict { background: #fff8e1; border-left: 4px solid #f9ab00; padding: 14px 16px; border-radius: 8px; font-size: 14px; }
+  .verdict b { color: #7c4a00; }
+  .foot { color: #888; font-size: 12px; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>平台智能客服 vs 未来客服 — 能力对照</h1>
+  <p class="sub">给店家看的版本：实话实说，平台强的地方不遮，未来客服强的地方讲清。2026-12-15</p>
+
+  <div class="card">
+    <h2>对照表</h2>
+    <table>
+      <tr>
+        <th class="c1">场景</th>
+        <th class="c2">平台智能客服（飞鸽官方机器人）</th>
+        <th class="c3">未来客服</th>
+        <th class="c4">谁更强</th>
+      </tr>
+      <tr>
+        <td><b>通用问答</b><br>这款是天然水晶吗？有证书吗？怎么发货？</td>
+        <td>能答，又快又顺，表达更像人话。免费，内置，开箱即用。</td>
+        <td>也能答，但这不是卖点。未来客服答这类问题时要先核实商品资料，不编。</td>
+        <td><span class="lose">平台</span><span class="tag tag-plat">免费+顺滑</span></td>
+      </tr>
+      <tr>
+        <td><b>店铺专属规则</b><br>补偿报多少？低于[证书门槛]有没有证书？超[定制范围上限]收多少定制费？</td>
+        <td>不知道这家店的具体规则，只能按通用话术回，容易答错或答不到点上。</td>
+        <td>知道。店铺规则都写进知识库：补偿只报[补偿范围]、低于[证书门槛]按标价没证书、超[定制范围上限]收[定制费]，[部分品类]不单独出证。</td>
+        <td><span class="win">未来客服</span><span class="tag tag-weilai">懂这家店</span></td>
+      </tr>
+      <tr>
+        <td><b>谈价 / 议价</b><br>能不能再便宜点？八折加个礼物，我给五星，再返现五块行不行？</td>
+        <td>只会按通用话术回，不会按这款的真实活动去查，也不会拆包谈，谈着谈着容易把单子谈黄。</td>
+        <td>按这款的实际活动去查，能打几折、有没有礼品逐项确认；五星不拿来换、返现直接说没有；八折打不了就报真实优惠、算到手价，留住顾客。</td>
+        <td><span class="win">未来客服</span><span class="tag tag-weilai">会谈价</span></td>
+      </tr>
+      <tr>
+        <td><b>手围定制</b><br>我手围 15，想要素一点；100 斤能戴吗；纸币绕一圈是多少？</td>
+        <td>只能给通用量法，不知道这家店的定制范围、哪款能做、超了怎么收费。</td>
+        <td>按这家店的定制规则走：[定制范围]常规、超[定制范围上限]收[定制费]；量法三步核查，量不准不下结论。</td>
+        <td><span class="win">未来客服</span><span class="tag tag-weilai">懂定制</span></td>
+      </tr>
+      <tr>
+        <td><b>维修 / 换货 / 投诉</b><br>珠子裂了、少了两颗、换货寄回两天没动静</td>
+        <td>只能走通用售后流程，不知道这家店的维修、换货、赔付具体怎么办。</td>
+        <td>按这家店的售后流程走：先接情绪，再行动；给具体解决路径；补偿只报范围不报上限，金额由负责人定。</td>
+        <td><span class="win">未来客服</span><span class="tag tag-weilai">会处理</span></td>
+      </tr>
+      <tr>
+        <td><b>情绪处理</b><br>顾客带着火气来、质疑、催、失望</td>
+        <td>按流程回，容易显得冷冰冰，顾客觉得没人听他说话。</td>
+        <td>先接情绪，再行动；真诚、尊重、共情，再给行动和下一步。</td>
+        <td><span class="win">未来客服</span><span class="tag tag-weilai">有人味</span></td>
+      </tr>
+      <tr>
+        <td><b>表达 / 话术</b><br>回复顺不顺、像不像人说的</td>
+        <td>目前更顺、更像人话。这是平台的优势，也是店家这次反馈的原话。</td>
+        <td>正在追。刚按销售原则改了 31 条（加 momentum、加软收口、不干巴巴甩规则），表达上还有得追，但准确性不丢。</td>
+        <td><span class="lose">平台（目前）</span><span class="tag tag-plat">待追赶</span></td>
+      </tr>
+      <tr>
+        <td><b>价格</b></td>
+        <td>免费，平台内置。</td>
+        <td>收费，卖的是实施服务（按店家数据训专属客服、落地、陪跑），不是纯软件订阅。</td>
+        <td><span class="lose">平台</span><span class="tag tag-plat">免费</span></td>
+      </tr>
+      <tr>
+        <td><b>数据 / 训练</b></td>
+        <td>通用模型，没用这家店的真实聊天记录训过。</td>
+        <td>用这家店的真实场景训过：453 个用例、1,664 条回复，覆盖售前、售中、售后，含 447 条压力分支。</td>
+        <td><span class="win">未来客服</span><span class="tag tag-weilai">专属</span></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>一句话结论</h2>
+    <div class="point"><b>平台机器人答的是“通用问题”，未来客服处理的是“这家店的具体问题”。</b>
+    <p>通用问答平台免费又顺，未来客服不跟它拼这个。未来客服的价值在平台做不了的那部分：谈价、定制、维修、投诉、情绪处理，外加按店家真实数据训出来的专属客服。</p></div>
+    <div class="point"><b>表达是短板，正在补。</b>
+    <p>平台的回复更顺，这是实话。刚改的 31 条就是在补表达——让回复既准、又像人说的。这块要持续追，不能停。</p></div>
+    <div class="point"><b>卖法要收窄。</b>
+    <p>别卖“自动回消息”，卖“这家店的专属客服”：懂店规、会谈价、能处理维修投诉、接得住情绪。卖实施服务，不是卖软件。</p></div>
+  </div>
+
+  <div class="card">
+    <h2>跟店家可以这么说</h2>
+    <div class="verdict">
+      “平台机器人通用问题答得确实好，免费的，您留着用。未来客服不是来替它的，是来补它补不了的那块——顾客一谈价、一要定制、一出问题要维修投诉，平台机器人就按通用话术回了，未来客服按您店的规矩和真实情况处理。您看，谈价这块、维修这块，平台机器人做不了，未来客服能接住。”
+    </div>
+  </div>
+
+  <p class="foot">依据：未来客服话术库 453 个用例、1,664 条回复；店铺规则（示例占位符）；店家 2026-12-15 反馈（平台智能客服能解决很多问题、表达更好）。平台侧能力为通用描述，未逐项实测，如有出入以平台实际表现为准。</p>
+</div>
+</body>
+</html>

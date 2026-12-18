@@ -124,7 +124,7 @@
         .ys-center main { overflow:auto; padding:16px 22px } .ys-center label { display:block; margin:12px 0 } .ys-center textarea,.ys-center input:not([type=checkbox]),.ys-center select { display:block; width:100%; font:inherit; padding:8px; border:1px solid #cbd3df; border-radius:7px; background:white; color:#182230 }
         .ys-center small,.ys-center .muted { color:#667085 } .ys-center button { padding:8px 12px; border:0; border-radius:7px; background:#edf2fa; color:#25456e; cursor:pointer; font:inherit } .ys-center button:disabled { opacity:.5; cursor:default } .ys-center button.primary,.ys-center button.active { background:#235ae4; color:white }
         .ys-center article { border:1px solid #e3e8ef; border-radius:10px; padding:14px; margin:12px 0; overflow-wrap:anywhere } .ys-center .current { border-color:#235ae4 } .ys-center .ys-status { color:#175cd3; padding:8px 20px } .ys-center summary { cursor:pointer } .ys-center details { margin:12px 0 }
-      </style><section class="ys-center" aria-label="语枢客服工作台"><header><b>语枢客服 · 工作台</b><button data-action="close">关闭</button></header>
+      </style><section class="ys-center" aria-label="未来客服工作台"><header><b>未来客服 · 工作台</b><button data-action="close">关闭</button></header>
       <nav>${[["rules", "店铺规则"], ["handoff", "人工接管"], ["evidence", "运行记录"]].map(([id, title]) => `<button data-tab="${id}" class="${tab === id ? "active" : ""}">${title}</button>`).join("")}<button data-action="refresh">刷新</button></nav><div class="ys-status" role="status"></div><main>${body}</main></section>`;
     }
   }

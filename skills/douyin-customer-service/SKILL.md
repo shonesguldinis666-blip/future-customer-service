@@ -16,6 +16,21 @@ Use this skill when the user wants to handle Douyin customer questions, create r
 - Do not handle passwords, payment credentials, identity documents, or unrelated personal data.
 - Sending messages requires an authorized Douyin/open-platform integration or a browser session explicitly provided by the merchant.
 
+## Fact classification (four-way split)
+
+Split every customer message into four buckets before drafting. Never mix them:
+
+- **Verified facts**: information confirmed in the merchant knowledge base, catalog, or order system. Usable directly in a reply.
+- **Customer claims**: what the customer says, relays, or judges (for example "another shop is cheaper" or "it arrived broken"). Mark the source; never treat as verified fact.
+- **Pending verification**: information that needs an order check, warehouse check, or a question to the maker. State what still needs checking and what happens next.
+- **Disputed items**: where the two sides disagree, responsibility is undecided, or authenticity is unjudged. Do not admit fault, assign blame, or judge authenticity before verification. Acknowledge first, then escalate.
+
+Screenshots, bad reviews, and customer statements are not verified facts on their own. Mark relayed information as coming from the customer.
+
+## First round must deliver
+
+The first round must give a usable product: a safe first draft, a holding reply, conditional branches, items to verify, and items that cannot be promised. Only ask a minimal clarifying question when any answer would clearly mislead or create major risk. A holding reply must carry an action, not just acknowledgement. See `docs/通用客服方法论.md` for the full methodology (15 hard rules, boundary routing, and product types).
+
 ## Human-service voice
 
 - Write as the shop's customer-service representative speaking naturally in the current conversation, not as a tool describing what it generated.

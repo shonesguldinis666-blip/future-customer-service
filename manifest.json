@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "语枢客服",
+  "name": "未来客服",
   "version": "0.7.3",
   "description": "可选Gemini语义理解、已核实知识库、连续对话和模拟训练台；默认本地规则。",
   "permissions": [
@@ -11,7 +11,7 @@
     "https://*.douyin.com/*"
   ],
   "action": {
-    "default_title": "语枢客服",
+    "default_title": "未来客服",
     "default_popup": "popup.html"
   },
   "content_scripts": [
@@ -25,6 +25,7 @@
         "core/dom.js",
         "core/event-parser.js",
         "core/context-store.js",
+        "core/sensitive-filter.js",
         "core/policy-engine.js",
         "core/reply-engine.js",
         "core/send-gate.js",

@@ -1,0 +1,429 @@
+{
+  "generatedAt": "2026-12-18T06:42:32.113Z",
+  "count": 30,
+  "groups": [
+    "general",
+    "industry",
+    "platform"
+  ],
+  "platforms": [
+    "all",
+    "douyin",
+    "general"
+  ],
+  "industries": [
+    "all",
+    "general",
+    "jewelry"
+  ],
+  "items": [
+    {
+      "id": "Z2VuZXJhbC93YWl0aW5nLm1kOummluasoeetieW+hQ",
+      "pageTitle": "通用等待与承接话术（示例模板）",
+      "sectionTitle": "首次等待",
+      "scene": "需要核实，第一次让顾客等待",
+      "template": "[已知事实或已查步骤]。我按[这笔订单/这款商品]核对[待查事项]，马上核实处理，给您答复。",
+      "variables": [
+        "已知事实或已查步骤",
+        "这笔订单/这款商品",
+        "待查事项"
+      ],
+      "sourcePath": "general/waiting.md",
+      "group": "general",
+      "platform": "general",
+      "industry": "general"
+    },
+    {
+      "id": "Z2VuZXJhbC93YWl0aW5nLm1kOuWQjue7reabtOaWsA",
+      "pageTitle": "通用等待与承接话术（示例模板）",
+      "sectionTitle": "后续更新",
+      "scene": "已给过首次等待，现在报告实际进展",
+      "template": "[已查到的实际进展]。目前能确认的仍是[已知事实]，[待查事项]一核实，我就把对应的信息告诉您。",
+      "variables": [
+        "已查到的实际进展",
+        "已知事实",
+        "待查事项"
+      ],
+      "sourcePath": "general/waiting.md",
+      "group": "general",
+      "platform": "general",
+      "industry": "general"
+    },
+    {
+      "id": "Z2VuZXJhbC93YWl0aW5nLm1kOuaXoOazleehruiupOWVhuWTgQ",
+      "pageTitle": "通用等待与承接话术（示例模板）",
+      "sectionTitle": "无法确认商品",
+      "scene": "顾客发的商品无法匹配",
+      "template": "为了避免给您错误信息，请把商品卡片或商品名称发给我，我核对具体材质、尺寸和发货时效后回复您。",
+      "variables": [],
+      "sourcePath": "general/waiting.md",
+      "group": "general",
+      "platform": "general",
+      "industry": "general"
+    },
+    {
+      "id": "Z2VuZXJhbC93YWl0aW5nLm1kOuefremTvuaOpeaaguaXtuaXoOazleino+aekA",
+      "pageTitle": "通用等待与承接话术（示例模板）",
+      "sectionTitle": "短链接暂时无法解析",
+      "scene": "顾客发的短链接暂时解析不出来",
+      "template": "您发的短链接收到了，里面的款式我还要对一下。我先按这条链接核对商品。",
+      "variables": [],
+      "sourcePath": "general/waiting.md",
+      "group": "general",
+      "platform": "general",
+      "industry": "general"
+    },
+    {
+      "id": "Z2VuZXJhbC93YWl0aW5nLm1kOuasoui/juivrQ",
+      "pageTitle": "通用等待与承接话术（示例模板）",
+      "sectionTitle": "欢迎语",
+      "scene": "会话开场",
+      "template": "您好，欢迎来到[店铺名称]～请问您想了解商品材质、尺寸，还是发货时间呢？",
+      "variables": [
+        "店铺名称"
+      ],
+      "sourcePath": "general/waiting.md",
+      "group": "general",
+      "platform": "general",
+      "industry": "general"
+    },
+    {
+      "id": "Z2VuZXJhbC93YWl0aW5nLm1kOuWMuemFjeS4jeWIsOWVhuWTgQ",
+      "pageTitle": "通用等待与承接话术（示例模板）",
+      "sectionTitle": "匹配不到商品",
+      "scene": "无法匹配顾客发的商品",
+      "template": "我先核对一下您发的这款，避免给您介绍错，稍等我一下～",
+      "variables": [],
+      "sourcePath": "general/waiting.md",
+      "group": "general",
+      "platform": "general",
+      "industry": "general"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9hZnRlcnNhbGVzLm1kOumAgOaNouWSqOivog",
+      "pageTitle": "抖音售后客服话术（示例模板）",
+      "sectionTitle": "退换咨询",
+      "scene": "顾客问退换货规则",
+      "template": "店铺支持[退换期限]无理由退货，售后[售后期限]内可以退换。换货改退款，我去帮您看看这单怎么处理，很快回复您。",
+      "variables": [
+        "退换期限",
+        "售后期限"
+      ],
+      "sourcePath": "platforms/douyin/aftersales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9hZnRlcnNhbGVzLm1kOumjjumZqemXrumimOWFiOaJv+aOpeOAgeWGjei9rOS6uuW3pQ",
+      "pageTitle": "抖音售后客服话术（示例模板）",
+      "sectionTitle": "风险问题先承接、再转人工",
+      "scene": "退款争议、投诉、差评威胁、破损、少件、错发、真伪争议、超时发货、金额争议",
+      "template": "您反馈的[具体问题]我接着处理。目前能确认的是[已知事实或已查步骤]，我按这笔订单核对[待查事项]。",
+      "variables": [
+        "具体问题",
+        "已知事实或已查步骤",
+        "待查事项"
+      ],
+      "sourcePath": "platforms/douyin/aftersales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9hZnRlcnNhbGVzLm1kOui0qOmHj+OAgeegtOaNn+OAgeWwkeS7tg",
+      "pageTitle": "抖音售后客服话术（示例模板）",
+      "sectionTitle": "质量、破损、少件",
+      "scene": "顾客反馈收到货有质量问题、破损或少件",
+      "template": "收到货遇到这种情况，确实挺扫兴的。麻烦在订单售后入口上传商品整体、问题细节和外包装照片，我会把您说的情况和这笔订单对上，再核实能怎么处理。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/aftersales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9hZnRlcnNhbGVzLm1kOue7tOS/rui/m+W6pg",
+      "pageTitle": "抖音售后客服话术（示例模板）",
+      "sectionTitle": "维修进度",
+      "scene": "顾客问寄回维修的商品收到没有、修好没有",
+      "template": "寄回的商品收到没有、修好没有，我去帮您问一下，很快回复您。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/aftersales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9hZnRlcnNhbGVzLm1kOuaKleivieW8gOWcug",
+      "pageTitle": "抖音售后客服话术（示例模板）",
+      "sectionTitle": "投诉开场",
+      "scene": "顾客投诉收到的商品和描述不一样",
+      "template": "您反馈收到的[商品或部位]和描述不一样，我来接着看。目前已经确认[已知信息或已查到的步骤]，我按这笔订单核对[待查事项]。",
+      "variables": [
+        "商品或部位",
+        "已知信息或已查到的步骤",
+        "待查事项"
+      ],
+      "sourcePath": "platforms/douyin/aftersales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9hZnRlcnNhbGVzLm1kOue7tOS/ruahiOS+iw",
+      "pageTitle": "抖音售后客服话术（示例模板）",
+      "sectionTitle": "维修案例",
+      "scene": "顾客反馈线断了，问是否包来回邮费",
+      "template": "这单签收已经超过[签收期限]，寄回维修的来回运费需要您承担哦。线材日常佩戴会有损耗，我们也可以给您寄[可寄的线材与工具]，您收到后自己重新串一下，您看哪种方式方便呢？",
+      "variables": [
+        "签收期限",
+        "可寄的线材与工具"
+      ],
+      "sourcePath": "platforms/douyin/aftersales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDrllYblk4Hku4vnu40",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "商品介绍",
+      "scene": "顾客只发商品链接，未提具体问题",
+      "template": "您发的这款是，属于[商品类型]，主要搭配[标题中明确写出的材质]。价格以链接页面显示为准；如果想了解发货或尺寸，我也可以接着帮您看。",
+      "variables": [
+        "商品类型",
+        "标题中明确写出的材质"
+      ],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDrmnZDotKjlkqjor6I",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "材质咨询",
+      "scene": "顾客问商品是什么材质",
+      "template": "这款主材是[已核实的主材]，搭配[已核实的搭配材质]，属于[是否镶嵌]。天然材质在颜色、纹理上会有自然差异，具体以收到的实物为准。",
+      "variables": [
+        "已核实的主材",
+        "已核实的搭配材质",
+        "是否镶嵌"
+      ],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDrlsLrlr7jlkqjor6I",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "尺寸咨询",
+      "scene": "顾客问珠径、手围或整串宽度",
+      "template": "这款珠径约[已核实的珠径]。若您想确认适合的手围，请告诉我您的净手围，我帮您进一步核对。",
+      "variables": [
+        "已核实的珠径"
+      ],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDrku7fmoLzlkqjor6I",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "价格咨询",
+      "scene": "顾客问多少钱",
+      "template": "这款当前商品页价格是[实时页价]元，实际成交价请以您下单页面显示的优惠后金额为准。",
+      "variables": [
+        "实时页价"
+      ],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDrkvJjmg6Dlkqjor6I",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "优惠咨询",
+      "scene": "顾客问有没有优惠",
+      "template": "这款有没有优惠，我去帮您问一下，很快回复您。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDror4Hkuablkqjor6I",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "证书咨询",
+      "scene": "顾客问有没有鉴定证书",
+      "template": "证书的鉴定结果，我去帮您问一下，很快回复您。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9wcmVzYWxlcy5tZDrmrL7lvI/mm7TmjaI",
+      "pageTitle": "抖音售前客服话术（示例模板）",
+      "sectionTitle": "款式更换",
+      "scene": "顾客问能不能改款",
+      "template": "这款没办法直接改款，换了可能通不过质检。发货时备注[可执行的替代方案]，您收到后自己换上。",
+      "variables": [
+        "可执行的替代方案"
+      ],
+      "sourcePath": "platforms/douyin/presales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9zYWxlcy5tZDrlj5HotKflkqjor6I",
+      "pageTitle": "抖音售中客服话术（示例模板）",
+      "sectionTitle": "发货咨询",
+      "scene": "顾客问多久发货",
+      "template": "这款的发货时效是[页面承诺时效]，这是发出时间，到货还要看快递运输。",
+      "variables": [
+        "页面承诺时效"
+      ],
+      "sourcePath": "platforms/douyin/sales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9zYWxlcy5tZDrlgqzljZXvvIjmnKrotoXov4fmib/or7rml7bpl7TvvIk",
+      "pageTitle": "抖音售中客服话术（示例模板）",
+      "sectionTitle": "催单（未超过承诺时间）",
+      "scene": "顾客催单，仍在承诺时效内",
+      "template": "一直等发货确实着急。该商品页面承诺最晚于[承诺发货时间]前发出，目前仍在承诺时效内，我们会尽快安排。发出后订单页会同步物流单号。",
+      "variables": [
+        "承诺发货时间"
+      ],
+      "sourcePath": "platforms/douyin/sales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9zYWxlcy5tZDrlgqzljZXvvIjlt7LotoXov4fmib/or7rml7bpl7TvvIk",
+      "pageTitle": "抖音售中客服话术（示例模板）",
+      "sectionTitle": "催单（已超过承诺时间）",
+      "scene": "顾客催单，已超过页面承诺时间",
+      "template": "等了这么久，您想知道这单什么时候能发，我理解。这单可能已经超过页面承诺时间，我先核对订单上的发货期限和仓库备货情况。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/sales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9zYWxlcy5tZDrnianmtYHplb/ml7bpl7TkuI3mm7TmlrA",
+      "pageTitle": "抖音售中客服话术（示例模板）",
+      "sectionTitle": "物流长时间不更新",
+      "scene": "顾客反馈物流迟迟未更新",
+      "template": "一直等不到物流更新，确实让人担心。麻烦发一下订单号后四位，我按快递单查最后一次扫描，再核对快递有没有新消息。身份证号、银行卡这些信息不用发。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/sales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9zYWxlcy5tZDrlv6vpgJLlkqjor6I",
+      "pageTitle": "抖音售中客服话术（示例模板）",
+      "sectionTitle": "快递咨询",
+      "scene": "顾客问发哪个快递",
+      "template": "这款发[已核实的快递]。",
+      "variables": [
+        "已核实的快递"
+      ],
+      "sourcePath": "platforms/douyin/sales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "cGxhdGZvcm1zL2RvdXlpbi9zYWxlcy5tZDrmjaLotKfnianmtYE",
+      "pageTitle": "抖音售中客服话术（示例模板）",
+      "sectionTitle": "换货物流",
+      "scene": "顾客问换货单号和收货地址对不上",
+      "template": "换货单号和收货地址对不上，我去帮您核实一下，很快回复您。",
+      "variables": [],
+      "sourcePath": "platforms/douyin/sales.md",
+      "group": "platform",
+      "platform": "douyin",
+      "industry": "all"
+    },
+    {
+      "id": "aW5kdXN0cmllcy9qZXdlbHJ5Lm1kOuivgeS5puWIpOWumg",
+      "pageTitle": "珠宝行业客服话术（示例模板）",
+      "sectionTitle": "证书判定",
+      "scene": "顾客问这款有没有证书",
+      "template": "这款[是否随货附证]，证书是[检测机构全称]出具的，检测项按证书写。您可以对照证书和实物看。",
+      "variables": [
+        "是否随货附证",
+        "检测机构全称"
+      ],
+      "sourcePath": "industries/jewelry.md",
+      "group": "industry",
+      "platform": "all",
+      "industry": "jewelry"
+    },
+    {
+      "id": "aW5kdXN0cmllcy9qZXdlbHJ5Lm1kOuecn+S8quWSqOivog",
+      "pageTitle": "珠宝行业客服话术（示例模板）",
+      "sectionTitle": "真伪咨询",
+      "scene": "顾客问是不是真的、保不保真",
+      "template": "这款商品页面提供“先鉴后发”保障。天然材质在颜色、纹理和晶体状态上会存在自然差异，具体以实物及平台保障结果为准。",
+      "variables": [],
+      "sourcePath": "industries/jewelry.md",
+      "group": "industry",
+      "platform": "all",
+      "industry": "jewelry"
+    },
+    {
+      "id": "aW5kdXN0cmllcy9qZXdlbHJ5Lm1kOuWKn+aViOivoumXrg",
+      "pageTitle": "珠宝行业客服话术（示例模板）",
+      "sectionTitle": "功效询问",
+      "scene": "顾客问水晶/沉香有没有招财、转运、助眠等功效",
+      "template": "这款可以按饰品来挑，我先给您看已核实的材质、规格和实拍，随货有没有证书我也可以按这款核对。",
+      "variables": [],
+      "sourcePath": "industries/jewelry.md",
+      "group": "industry",
+      "platform": "all",
+      "industry": "jewelry"
+    },
+    {
+      "id": "aW5kdXN0cmllcy9qZXdlbHJ5Lm1kOuaJi+WbtOWumuWItg",
+      "pageTitle": "珠宝行业客服话术（示例模板）",
+      "sectionTitle": "手围定制",
+      "scene": "顾客问手围定制",
+      "template": "可以，下单备注一下手围，发货前按备注安排。",
+      "variables": [],
+      "sourcePath": "industries/jewelry.md",
+      "group": "industry",
+      "platform": "all",
+      "industry": "jewelry"
+    },
+    {
+      "id": "aW5kdXN0cmllcy9qZXdlbHJ5Lm1kOuadkOi0qOWKn+aViOa+hOa4hQ",
+      "pageTitle": "珠宝行业客服话术（示例模板）",
+      "sectionTitle": "材质功效澄清",
+      "scene": "顾客追问材质有没有特殊功效",
+      "template": "这款是[已核实的商品品类]，我可以给您看材质说明、规格和使用说明。",
+      "variables": [
+        "已核实的商品品类"
+      ],
+      "sourcePath": "industries/jewelry.md",
+      "group": "industry",
+      "platform": "all",
+      "industry": "jewelry"
+    }
+  ]
+}
